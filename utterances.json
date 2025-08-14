@@ -1,0 +1,227 @@
+[{
+    "text": "Necesito dermatología mañana por la tarde en Jiutepec y confírmame por WhatsApp",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 9,
+        "end": 21,
+        "body": "dermatología",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 22,
+        "end": 41,
+        "body": "mañana por la tarde",
+        "entities": []
+      },
+      {
+        "entity": "metodo_contacto:metodo_contacto",
+        "start": 71,
+        "end": 79,
+        "body": "WhatsApp",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Una revisión con odontología el viernes a las 4 pm en Temixco, avísame por teléfono",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 17,
+        "end": 28,
+        "body": "odontología",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 32,
+        "end": 50,
+        "body": "viernes a las 4 pm",
+        "entities": []
+      },
+      {
+        "entity": "metodo_contacto:metodo_contacto",
+        "start": 75,
+        "end": 83,
+        "body": "teléfono",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Cita para pediatría el lunes en la mañana en Centro",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 10,
+        "end": 19,
+        "body": "pediatría",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 23,
+        "end": 41,
+        "body": "lunes en la mañana",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Cámbiame la cita del martes a las 10 para el jueves a las 12 en Centro",
+    "intent": "reagendar",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 21,
+        "end": 36,
+        "body": "martes a las 10",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 45,
+        "end": 60,
+        "body": "jueves a las 12",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Reprograma mi cita para mañana a las 3 pm en Jiutepec",
+    "intent": "reagendar",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 24,
+        "end": 41,
+        "body": "mañana a las 3 pm",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "¿Podemos mover la consulta del 20 de septiembre al 23 de septiembre?",
+    "intent": "reagendar",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 31,
+        "end": 47,
+        "body": "20 de septiembre",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 51,
+        "end": 67,
+        "body": "23 de septiembre",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Cancela mi cita de cardiología de mañana a las 10",
+    "intent": "cancelar_cita",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 34,
+        "end": 49,
+        "body": "mañana a las 10",
+        "entities": []
+      },
+      {
+        "entity": "especialidad:especialidad",
+        "start": 19,
+        "end": 30,
+        "body": "cardiología",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Quiero cancelar la consulta del viernes",
+    "intent": "cancelar_cita",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 32,
+        "end": 39,
+        "body": "viernes",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Quiero comprar boletos para un concierto",
+    "entities": [],
+    "traits": [],
+    "out_of_scope": true
+  },
+  {
+    "text": "¿Cuál es el precio del dólar hoy?",
+    "entities": [],
+    "traits": [],
+    "out_of_scope": true
+  },
+  {
+    "text": "Necesito hablar con alguien del equipo",
+    "intent": "asesor",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "Pásame con un asesor, por favor",
+    "intent": "asesor",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "¿A qué hora abren mañana?",
+    "intent": "horarios",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 18,
+        "end": 24,
+        "body": "mañana",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Horarios de atención el sábado",
+    "intent": "horarios",
+    "entities": [
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 24,
+        "end": 30,
+        "body": "sábado",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Listo, muchas gracias",
+    "intent": "adios",
+    "entities": [],
+    "traits": []
+  }
+]

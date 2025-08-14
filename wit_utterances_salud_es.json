@@ -1,0 +1,200 @@
+[
+  {
+    "text": "Hola",
+    "intent": "Saludo",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "Buen día, ¿me puedes ayudar?",
+    "intent": "Saludo",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "Gracias, hasta luego",
+    "intent": "adios",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "¿Cuál es el horario de la clínica?",
+    "intent": "horarios",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "Quiero hablar con un asesor humano",
+    "intent": "asesor",
+    "entities": [],
+    "traits": []
+  },
+  {
+    "text": "Tengo tos desde anoche, ¿qué me recomiendas?",
+    "intent": "recomendaciones",
+    "entities": [
+      {
+        "entity": "sintomas:sintomas",
+        "start": 6,
+        "end": 9,
+        "body": "tos",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Me duele la cabeza, ¿qué puedo tomar?",
+    "intent": "recomendaciones",
+    "entities": [
+      {
+        "entity": "sintomas:sintomas",
+        "start": 3,
+        "end": 18,
+        "body": "duele la cabeza",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Traigo fiebre y dolor de cuerpo",
+    "intent": "recomendaciones",
+    "entities": [
+      {
+        "entity": "sintomas:sintomas",
+        "start": 7,
+        "end": 13,
+        "body": "fiebre",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Tengo dolor en el pecho y me falta el aire",
+    "intent": "recomendaciones",
+    "entities": [
+      {
+        "entity": "sintomas:sintomas",
+        "start": 6,
+        "end": 23,
+        "body": "dolor en el pecho",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Mi hijo tiene diarrea desde ayer",
+    "intent": "recomendaciones",
+    "entities": [
+      {
+        "entity": "sintomas:sintomas",
+        "start": 14,
+        "end": 21,
+        "body": "diarrea",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Estoy resfriado con gripe y escurrimiento nasal",
+    "intent": "recomendaciones",
+    "entities": [
+      {
+        "entity": "sintomas:sintomas",
+        "start": 20,
+        "end": 25,
+        "body": "gripe",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Quiero una cita con pediatría mañana a las 5 pm en Jiutepec",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 20,
+        "end": 29,
+        "body": "pediatría",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 30,
+        "end": 47,
+        "body": "mañana a las 5 pm",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Necesito consulta de cardiología el próximo martes a las 10 en Centro",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 21,
+        "end": 32,
+        "body": "cardiología",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 36,
+        "end": 59,
+        "body": "próximo martes a las 10",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Agéndame ginecología el 15 de septiembre a las 9:30 en Sucursal Centro",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 9,
+        "end": 20,
+        "body": "ginecología",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 24,
+        "end": 51,
+        "body": "15 de septiembre a las 9:30",
+        "entities": []
+      }
+    ],
+    "traits": []
+  },
+  {
+    "text": "Deseo una cita de medicina general hoy a las 18:00 en Cuernavaca",
+    "intent": "citas",
+    "entities": [
+      {
+        "entity": "especialidad:especialidad",
+        "start": 18,
+        "end": 34,
+        "body": "medicina general",
+        "entities": []
+      },
+      {
+        "entity": "wit$datetime:datetime",
+        "start": 35,
+        "end": 50,
+        "body": "hoy a las 18:00",
+        "entities": []
+      }
+    ],
+    "traits": []
+  }
+]
